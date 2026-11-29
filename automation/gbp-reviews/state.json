@@ -59,6 +59,7 @@
     "AbFvOqmA3miWnBCz9dA6rpWVeg0WetXQGBehXxL8g4typM5ymO57Os8mb1Le8nhN0oToXNW_UASR",
     "AbFvOqmC3TDHX3KybwroVhfdZLk4bn9NfCeXbXCw1AXKgxPuvCoBeCZRb_e8mKda9yPsuMmQfWb4dw",
     "AbFvOqmDB0JnqYCMCc-oAw6dV9ycJgqOBstWADEN0qWEhv3xazW08YTiIYRXoKX5ZCxJ_1J9PXcQ2A",
+    "AbFvOqmE1qXQN6yT549Qih03gQ0FzU7dKGAwX7vMFs9fi0og4qh2Q78FlE8p_9CI-ooYIKp7MBviMQ",
     "AbFvOqmEdYge7qQ-R5mRkXSYj8Vr31wKfPZMv5MaGTaQz-NaERHCQag-swe2zu6qlpi3ti7gac3P4Q",
     "AbFvOqmFMe0m6NdPRsrm4TrBKJjs7LddidNs813pu2Aqyf6DMZPSunWilvhhaJ29U5_R-Q80pRH8dA",
     "AbFvOqmGNzGyTleUyNhcti1YdgkQS_rSheP3Y_0GlexPFZTa8LAUKkEUIgIFGqPDz5ERY8Y-D8ldKQ",
@@ -156,6 +157,11 @@
       "location": "wagrowiec",
       "stars": 5,
       "at": "2026-11-28T00:00:07.084Z"
+    },
+    "AbFvOqmE1qXQN6yT549Qih03gQ0FzU7dKGAwX7vMFs9fi0og4qh2Q78FlE8p_9CI-ooYIKp7MBviMQ": {
+      "location": "rogozno",
+      "stars": 5,
+      "at": "2026-11-29T22:39:16.413Z"
     }
   }
 }
