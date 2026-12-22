@@ -69,6 +69,7 @@
     "AbFvOqmIG69jtKJJ59c34gZ2_4NfRktUML-Dbwr-NpPxcmxY3aw0qt857jcYyNAytw4GJqLtTi_C",
     "AbFvOqmKariEAX7AFX1XBfJUojU_nclAN-oVtbW62jYFU6KNmrB6HQkAL1yxdJvIdhg0J_vKwm4JGg",
     "AbFvOqmPSyJudHOJ3QERXXd7yQCWzlC80Ge9lt0hIs1nMUpoqE8nDyMv4MCLWcCR9S36C9JJGaA-DA",
+    "AbFvOqmS28qhM0BvEGHoArHStykibYdaTVIdz0-FyryqgddFXJLrqJVYJbOJBSVaK4kRWc--od6HXA",
     "AbFvOqmWWXBKyuAya_Bk-FlcOPks6wWSuFixTmR80L24lMYmK0ZwGjBaNrz83rhWhvrDRvbTuEapEQ",
     "AbFvOqmY1NAympz2_I1H_oUuggy_we2pYqck4QajVG8c94_MenhXImQK0po4CDkDdx2QNI5GRqYS",
     "AbFvOqmZ3KYACpm9AiX7WiyIghZZxXxZnUvjjDBin5DjtlUm5hzNSNRRZIl7WE4HbP79bbWLVoGxNg",
@@ -174,6 +175,11 @@
       "location": "wagrowiec",
       "stars": 5,
       "at": "2026-12-09T01:49:09.514Z"
+    },
+    "AbFvOqmS28qhM0BvEGHoArHStykibYdaTVIdz0-FyryqgddFXJLrqJVYJbOJBSVaK4kRWc--od6HXA": {
+      "location": "wagrowiec",
+      "stars": 5,
+      "at": "2026-12-22T21:24:48.167Z"
     }
   }
 }
